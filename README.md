@@ -77,3 +77,11 @@ GitHub: "jasperotene" (https://github.com/jasperotene)
 ---
 
 Exploring the intersection of Artificial Intelligence, Machine Learning, and Healthcare.
+## Application Preview
+
+The application allows users to enter patient health parameters
+and receive a machine-learning prediction.
+
+![CKD Prediction Demo](screenshots/ckd-app-demo.jpg)
+
+*Example prediction using synthetic data. Not for clinical use.*
